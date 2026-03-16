@@ -1,0 +1,16 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "spacing_gen",
+      "rootUri": "../",
+      "packageUri": "lib/",
+      "languageVersion": "3.0"
+    }
+  ],
+  "generator": "pub",
+  "generatorVersion": "3.11.1",
+  "flutterRoot": "file:///C:/sources/flutter_windows_3.24.3-stable/flutter",
+  "flutterVersion": "3.41.4",
+  "pubCache": "file:///C:/pub_cache"
+}

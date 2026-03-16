@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "spacing_gen"
+  ],
+  "packages": [
+    {
+      "name": "spacing_gen",
+      "version": "1.0.0",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}

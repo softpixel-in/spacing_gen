@@ -1,0 +1,9 @@
+name: spacing_gen
+description: A cli tool to generate spacing and padding constants.
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+executables:
+  spacing_gen:
