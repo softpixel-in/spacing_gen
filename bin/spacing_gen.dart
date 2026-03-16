@@ -1,4 +1,4 @@
-import 'package:spacing_gen/generator.dart';
+import 'package:spacing_gen/spacing_gen.dart';
 
 void main(List<String> args) {
   double base = 4.0;
