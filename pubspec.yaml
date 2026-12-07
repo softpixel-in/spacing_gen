@@ -1,6 +1,6 @@
 name: spacing_gen
 description: A cli tool to generate spacing and padding constants.
-version: 1.0.0
+version: 1.0.1
 repository: https://github.com/softpixel-in/spacing_gen
 homepage: https://github.com/softpixel-in/spacing_gen
 

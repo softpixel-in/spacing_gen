@@ -9,8 +9,8 @@
     }
   ],
   "generator": "pub",
-  "generatorVersion": "3.11.1",
-  "flutterRoot": "file:///C:/sources/flutter_windows_3.24.3-stable/flutter",
-  "flutterVersion": "3.41.4",
-  "pubCache": "file:///C:/pub_cache"
+  "generatorVersion": "3.14.0",
+  "flutterRoot": "file:///home/venkat/development/flutter",
+  "flutterVersion": "3.50.0",
+  "pubCache": "file:///home/venkat/.pub-cache"
 }
